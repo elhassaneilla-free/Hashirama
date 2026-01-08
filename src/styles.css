@@ -1,0 +1,19 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import 'tailwindcss';
+
+@theme {
+  --color-hash-dark: #0a1128;
+  --color-hash-red: #da3e3e;
+  --color-hash-beige: #f4f1ea;
+
+  --font-sans: 'Outfit', sans-serif;
+  --font-japanese: 'Noto Serif JP', serif;
+}
+
+body {
+  background-color: var(--color-hash-dark);
+  color: var(--color-hash-beige);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
